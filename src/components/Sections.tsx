@@ -162,8 +162,8 @@ export function About() {
       i like the invisible parts: schemas, apis, sockets. <span className={hl}>the stuff that makes an app actually work.</span>
     </>,
     <>
-      this summer i interned at reliance industries, building a compliance system across 7+ modules. before that i shipped{" "}
-      <span className={hl}>readme-ai, a cli that writes your readme for you — 750+ downloads on npm.</span>
+      this summer i interned at reliance industries, building a compliance system across 7+ modules. i also shipped{" "}
+      <span className={hl}>atomic-ratelimit, a redis-backed rate limiter for express that holds the line across servers.</span>
     </>,
     <>right now i&apos;m building outly, a location-based app for finding people and events near you.</>,
     <>

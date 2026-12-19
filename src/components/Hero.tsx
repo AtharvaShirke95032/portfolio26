@@ -185,8 +185,8 @@ export default function Hero() {
         <Kaomoji start={0} />
       </Draggable>
 
-      <FloatWindow id="w-readme" file="readme-ai.mov" w={240} h={130} pos={{ left: "38%", top: "8%" }} bounds={ref} delay={0.15} className={lg}
-        onOpen={() => openProject("readme-ai")}>
+      <FloatWindow id="w-ratelimit" file="atomic-ratelimit.mov" w={240} h={130} pos={{ left: "38%", top: "8%" }} bounds={ref} delay={0.15} className={lg}
+        onOpen={() => openProject("atomic-ratelimit")}>
         <TerminalArt />
       </FloatWindow>
 

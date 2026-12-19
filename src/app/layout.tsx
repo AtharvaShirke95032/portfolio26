@@ -8,7 +8,7 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 const caveat = Caveat({ variable: "--font-caveat", subsets: ["latin"], weight: ["500", "700"] });
 
 const description =
-  "Backend-focused full-stack developer building scalable APIs with Node.js, Express and React. Builder of Outly and README-AI.";
+  "Backend-focused full-stack developer building scalable APIs with Node.js, Express and React. Builder of Outly and atomic-ratelimit.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

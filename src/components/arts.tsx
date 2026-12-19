@@ -11,14 +11,14 @@ export function Media({ src, alt, children, className = "" }: { src?: string; al
   return <div className={`h-full w-full ${className}`}>{children}</div>;
 }
 
-/* npx readme-ai, typed out on a loop */
+/* atomic-ratelimit: a burst of 150 requests hitting limit: 5, typed out on a loop */
 const script = [
-  { t: "$ npx readme-ai", c: "text-neutral-100" },
-  { t: "✔ scanning project structure…", c: "text-emerald-400" },
-  { t: "✔ found: express, prisma, react", c: "text-emerald-400" },
-  { t: "✦ asking gemini nicely…", c: "text-violet-300" },
-  { t: "✔ wrote README.md (142 lines)", c: "text-emerald-400" },
-  { t: "done in 3.1s ✨", c: "text-amber-300" },
+  { t: "$ npm i atomic-ratelimit redis", c: "text-neutral-100" },
+  { t: "✦ token-bucket · limit 5 / 60s", c: "text-violet-300" },
+  { t: "→ firing 150 requests at once…", c: "text-neutral-400" },
+  { t: "✔ 200 OK × 5", c: "text-emerald-400" },
+  { t: "✖ 429 Too Many Requests × 145", c: "text-rose-400" },
+  { t: "exactly 5 got through ✨", c: "text-amber-300" },
 ];
 
 export function TerminalArt({ big }: { big?: boolean }) {

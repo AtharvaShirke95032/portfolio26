@@ -8,7 +8,7 @@ import { Folder } from "./icons";
 
 export function projectArt(p: Project, big?: boolean): ReactNode {
   const art =
-    p.id === "outly" ? <PhoneArt /> : p.id === "readme-ai" ? <TerminalArt big={big} /> : <DashboardArt />;
+    p.id === "outly" ? <PhoneArt /> : p.id === "atomic-ratelimit" ? <TerminalArt big={big} /> : <DashboardArt />;
   return (
     <Media src={p.image} alt={p.name}>
       {art}
